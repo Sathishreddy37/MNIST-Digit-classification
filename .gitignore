@@ -1,0 +1,22 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Caching and local environments
+.venv/
+venv/
+ENV/
+env/
+.venv_mnist/
+
+# Project-specific large files
+MNIST_Digit_Classification/python_dist/
+MNIST_Digit_Classification/python_dist.zip
+MNIST_Digit_Classification/pipeline.log
+MNIST_Digit_Classification/models/mnist_model.h5
+
+# OS generated files
+.DS_Store
+Thumbs.db
